@@ -41,7 +41,7 @@ contactForm.addEventListener("submit", function(event){
     } 
 
     //Phone number check
-    if (phone !== "" && !/^\d[0-9-]{9}$/.test(phone)) {
+    if (phone !== "" && !/^[0-9]{9,}$/.test(phone)) {
         messageBox.textContent = "Invalid phone number.";
         messageBox.className = "msg-error";
         return;
